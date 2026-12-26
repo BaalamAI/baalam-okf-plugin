@@ -1,0 +1,12 @@
+{
+  "name": "baalam",
+  "owner": { "name": "Baalam" },
+  "description": "Plugins de IA para trabajar con los agentes de Baalam",
+  "plugins": [
+    {
+      "name": "baalam-okf",
+      "source": "./plugins/baalam-okf",
+      "description": "Edita el OKF de un agente de Baalam y propone cambios de forma segura"
+    }
+  ]
+}

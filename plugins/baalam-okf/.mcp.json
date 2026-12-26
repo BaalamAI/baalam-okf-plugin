@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "okf": {
+      "type": "http",
+      "url": "https://okf-mcp.baalam.ai/mcp",
+      "oauth": {
+        "clientId": "okf-claude",
+        "callbackPort": 47823
+      }
+    }
+  }
+}

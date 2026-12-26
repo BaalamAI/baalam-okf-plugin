@@ -1,0 +1,7 @@
+{
+  "name": "baalam-okf",
+  "displayName": "Baalam OKF",
+  "version": "1.0.0",
+  "description": "Edita el OKF de un agente de Baalam: descarga la versión más nueva, propone el cambio y sigue su estado. Publicar lo hace una persona en la consola.",
+  "author": { "name": "Baalam" }
+}
