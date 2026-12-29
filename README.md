@@ -56,3 +56,4 @@ Luego autentica con `/mcp auth okf`.
 - El puerto local **`47823`** debe estar libre durante el inicio de sesión en Claude Code / Gemini CLI.
 - Cerrar sesión o cambiar de organización en la consola de Baalam revoca la sesión MCP: vuelve a iniciar sesión.
 - Ninguna herramienta del MCP publica cambios a producción; siempre se aprueban y publican desde la consola de Baalam.
+- El equipo de Baalam también puede buscar y leer conversaciones para encontrar qué corregir. Los clientes no tienen esas herramientas, y cada lectura queda registrada.
