@@ -6,7 +6,7 @@
     {
       "name": "baalam-okf",
       "source": "./plugins/baalam-okf",
-      "description": "Edita el OKF de un agente de Baalam y propone cambios de forma segura"
+      "description": "Edita, evalúa y publica el OKF de un agente de Baalam de forma segura"
     }
   ]
 }
