@@ -1,7 +1,7 @@
 {
   "name": "baalam-okf",
   "displayName": "Baalam OKF",
-  "version": "1.1.0",
-  "description": "Edita el OKF de un agente de Baalam: descarga la versión más nueva, propone el cambio y sigue su estado. Staff también lee conversaciones para saber qué corregir. Publicar lo hace una persona en la consola.",
+  "version": "1.2.0",
+  "description": "Edita, evalúa y publica el OKF de un agente de Baalam, todo en el lakehouse y sin git: descarga la versión más nueva, propone el cambio, corre sus evals y lo publica con tu confirmación. También lee conversaciones para saber qué corregir.",
   "author": { "name": "Baalam" }
 }
